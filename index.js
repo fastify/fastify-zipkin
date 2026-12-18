@@ -85,7 +85,7 @@ function basic404 (_req, reply) {
 }
 
 module.exports = fp(fastifyZipkin, {
-  fastify: '>=5.x',
+  fastify: '6.x',
   name: '@fastify/zipkin'
 })
 module.exports.default = fastifyZipkin
