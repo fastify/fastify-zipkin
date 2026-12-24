@@ -1,6 +1,6 @@
 {
   "name": "@fastify/zipkin",
-  "version": "4.0.4",
+  "version": "5.0.0-rc.0",
   "description": "Fastify plugin for Zipkin distributed tracing system.",
   "main": "index.js",
   "type": "commonjs",
